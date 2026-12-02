@@ -14,7 +14,7 @@
 
 Built with a custom dark theme with electric purple accents, Audify features a frameless window with a custom draggable title bar, real-time dual-channel stereo VU meters, a circular pulsing record button, system tray integration with global hotkey support, and streaming MP3 encoding that keeps memory usage low regardless of recording length.
 
-**Author & Credits:** Created by **Kimhong, Devs**  
+**Author & Credits:** Created by **Forxy**  
 **Version:** 1.0.0
 
 ---
@@ -140,7 +140,7 @@ When you inspect `dist/Audify.exe` > **Properties** > **Details**, you will see:
 - **File description**: Audify - High-Fidelity Audio Recorder
 - **Company**: Kimhong, Devs
 - **Product version**: 1.0.0.0
-- **Copyright**: Copyright © 2026 Kimhong, Devs. All rights reserved.
+- **Copyright**: Copyright © 2026 Forxy. All rights reserved.
 
 ---
 
