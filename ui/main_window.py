@@ -298,7 +298,7 @@ class MainWindow(QMainWindow):
         bottom_bar.addStretch()
 
         # Branding Footer
-        footer_label = QLabel("© Kimhong, Devs", self)
+        footer_label = QLabel("© Forxy", self)
         footer_label.setObjectName("footerText")
         bottom_bar.addWidget(footer_label)
 

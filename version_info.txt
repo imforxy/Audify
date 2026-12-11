@@ -17,11 +17,11 @@ VSVersionInfo(
         StringTable(
           '040904B0',
           [
-            StringStruct('CompanyName', 'Kimhong, Devs'),
+            StringStruct('CompanyName', 'Forxy'),
             StringStruct('FileDescription', 'Audify - Audio Recorder'),
             StringStruct('FileVersion', '1.0.0.0'),
             StringStruct('InternalName', 'Audify'),
-            StringStruct('LegalCopyright', 'Copyright (c) 2026 Kimhong, Devs. All rights reserved.'),
+            StringStruct('LegalCopyright', 'Copyright (c) 2026 Forxy. All rights reserved.'),
             StringStruct('OriginalFilename', 'Audify.exe'),
             StringStruct('ProductName', 'Audify'),
             StringStruct('ProductVersion', '1.0.0.0')

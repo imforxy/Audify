@@ -1,6 +1,6 @@
 """
 About Dialog for Audify.
-Displays branding, credits to "Kimhong, Devs", version 1.0.0, and technical stack details.
+Displays branding, credits to "Forxy", GitHub profile link, version 1.0.0, and technical stack details.
 """
 
 from PySide6.QtCore import Qt
@@ -22,7 +22,7 @@ class AboutDialog(QDialog):
     def __init__(self, icon_path: str = "", parent: QWidget = None) -> None:
         super().__init__(parent)
         self.setWindowTitle("About Audify")
-        self.setFixedSize(420, 440)
+        self.setFixedSize(420, 460)
         self.setStyleSheet("""
             QDialog {
                 background-color: #0F0F1A;
@@ -81,10 +81,21 @@ class AboutDialog(QDialog):
         credit_layout.setSpacing(4)
         credit_layout.setAlignment(Qt.AlignCenter)
 
-        created_by_label = QLabel("Created by Kimhong, Devs", credit_card)
+        created_by_label = QLabel("Created by Forxy", credit_card)
         created_by_label.setAlignment(Qt.AlignCenter)
-        created_by_label.setStyleSheet("font-size: 14px; font-weight: 700; color: #38BDF8;")
+        created_by_label.setStyleSheet("font-size: 14px; font-weight: 700; color: #38BDF8; border: none; background: transparent; padding: 0px;")
         credit_layout.addWidget(created_by_label)
+
+        github_label = QLabel(
+            '<a href="https://github.com/imforxy" style="color: #818CF8; text-decoration: none;">github.com/imforxy</a>',
+            credit_card
+        )
+        github_label.setAlignment(Qt.AlignCenter)
+        github_label.setOpenExternalLinks(True)
+        github_label.setTextInteractionFlags(Qt.TextBrowserInteraction)
+        github_label.setCursor(Qt.PointingHandCursor)
+        github_label.setStyleSheet("font-size: 12px; font-weight: 600; border: none; background: transparent; padding: 0px;")
+        credit_layout.addWidget(github_label)
 
         desc_label = QLabel(
             "High-fidelity system audio and microphone recorder\nwith real-time WASAPI loopback & streaming LAME MP3 encoding.",

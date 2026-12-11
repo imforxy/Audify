@@ -1,7 +1,8 @@
 ============================================================
               Audify - High-Fidelity Audio Recorder
                          Version 1.0.0
-                    Created by Kimhong, Devs
+                       Created by Forxy
+                 https://github.com/imforxy
 ============================================================
 
 Thank you for using Audify!
@@ -55,6 +56,7 @@ QUICK START GUIDE
 ------------------------------------------------------------
 SUPPORT & CREDITS
 ------------------------------------------------------------
-Developed by Kimhong, Devs.
+Developed by Forxy.
+GitHub: https://github.com/imforxy
 Built with PySide6, PyAudioWPatch, lameenc, and numpy.
 Enjoy recording!

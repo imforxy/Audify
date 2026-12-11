@@ -14,7 +14,8 @@
 
 Built with a custom dark theme with electric purple accents, Audify features a frameless window with a custom draggable title bar, real-time dual-channel stereo VU meters, a circular pulsing record button, system tray integration with global hotkey support, and streaming MP3 encoding that keeps memory usage low regardless of recording length.
 
-**Author & Credits:** Created by **Kimhong, Devs**  
+**Author & Developer:** **Forxy**  
+**GitHub:** [https://github.com/imforxy](https://github.com/imforxy)  
 **Version:** 1.0.0
 
 ---
@@ -42,7 +43,7 @@ Audify/
 ├── generate_assets.py       # Programmatic generator for icon.ico and icon.png
 ├── build_exe.py             # Packaging script invoking PyInstaller
 ├── Audify.spec              # PyInstaller specification file
-├── version_info.txt         # Windows PE executable metadata (Company: Kimhong, Devs)
+├── version_info.txt         # Windows PE executable metadata (Company: Forxy)
 ├── requirements.txt         # Exact dependencies specification
 ├── README.md                # Documentation & usage guide
 ├── assets/
@@ -56,7 +57,7 @@ Audify/
 │   └── settings.py          # Config & history manager (%APPDATA%/Audify/settings.json)
 ├── ui/
 │   ├── __init__.py
-│   ├── about_dialog.py      # About modal dialog crediting Kimhong, Devs (v1.0.0)
+│   ├── about_dialog.py      # About modal dialog crediting Forxy (v1.0.0)
 │   ├── history_widget.py    # Recording history dialog with play, reveal, delete
 │   ├── main_window.py       # Main frameless UI with devices, timer, and controls
 │   ├── record_button.py     # Circular record button with glowing pulse animation
@@ -79,7 +80,7 @@ Audify/
 Open PowerShell or Command Prompt in the project folder:
 ```powershell
 # Clone the repository
-git clone https://github.com/yourusername/Audify.git
+git clone https://github.com/imforxy/Audify.git
 cd Audify
 
 # Create a virtual environment
@@ -119,7 +120,7 @@ If you prefer to supply your own custom `.ico` file:
 
 ## Packaging into a Standalone `.exe`
 
-You can build a single windowed `.exe` with embedded icon, version info, and metadata crediting **Kimhong, Devs**.
+You can build a single windowed `.exe` with embedded icon, version info, and metadata crediting **Forxy**.
 
 ### Method 1: Using the Build Script
 ```powershell
@@ -138,9 +139,9 @@ dist/Audify.exe
 
 When you inspect `dist/Audify.exe` > **Properties** > **Details**, you will see:
 - **File description**: Audify - High-Fidelity Audio Recorder
-- **Company**: Kimhong, Devs
+- **Company**: Forxy
 - **Product version**: 1.0.0.0
-- **Copyright**: Copyright © 2026 Kimhong, Devs. All rights reserved.
+- **Copyright**: Copyright © 2026 Forxy. All rights reserved.
 
 ---
 

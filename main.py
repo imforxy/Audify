@@ -2,7 +2,8 @@
 Audify - Professional Windows Audio Recorder
 Records system loopback audio and microphone input directly to high-quality MP3.
 
-Created by Kimhong, Devs
+Created by Forxy
+GitHub: https://github.com/imforxy
 Version: 1.0.0
 """
 
@@ -34,7 +35,7 @@ def main() -> None:
 
     app = QApplication(sys.argv)
     app.setApplicationName("Audify")
-    app.setOrganizationName("Kimhong, Devs")
+    app.setOrganizationName("Forxy")
     app.setApplicationVersion("1.0.0")
 
     # Apply global modern dark stylesheet
